@@ -1,9 +1,8 @@
 import neostandard from 'neostandard'
 
 export default [
-  ...neostandard({
-    ignores: ['.public/**']
-  }),
+  { ignores: ['.public/**'] },
+  ...neostandard(),
   {
     rules: {
       curly: ['error', 'all']
